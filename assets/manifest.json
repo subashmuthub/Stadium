@@ -1,0 +1,17 @@
+{
+  "license": "CC0 (Poly Haven)",
+  "textures": {
+    "grass": "leafy_grass",
+    "asphalt": "asphalt_02",
+    "paving": "concrete_pavers"
+  },
+  "treeModel": "tree_small_02",
+  "treeGltfPath": ".cache/polyhaven/tree_model/tree_small_02.gltf",
+  "treeImpostor": {
+    "cols": 4,
+    "rows": 2,
+    "angles": 8,
+    "aspect": 0.64,
+    "heightMeters": 4.56
+  }
+}

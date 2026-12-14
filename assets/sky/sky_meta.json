@@ -1,0 +1,15 @@
+{
+  "id": "kloofendal_48d_partly_cloudy_puresky",
+  "license": "CC0",
+  "source": "Poly Haven",
+  "sun": {
+    "u": 0.5952,
+    "v": 0.2334,
+    "peakLum": 60450,
+    "dir": [
+      -0.37694,
+      0.74301,
+      -0.55304
+    ]
+  }
+}

@@ -1,0 +1,1468 @@
+{
+  "blocks": [
+    {
+      "blockIdx": 0,
+      "blockCode": 101,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 0,
+      "gate": "N1",
+      "price": 55,
+      "totalSeats": 348,
+      "availableSeats": 263,
+      "center": [
+        -46.98,
+        8.1,
+        -67.63
+      ],
+      "inwardNormal": [
+        0.6963,
+        0.7178
+      ]
+    },
+    {
+      "blockIdx": 1,
+      "blockCode": 102,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 1,
+      "gate": "N2",
+      "price": 55,
+      "totalSeats": 365,
+      "availableSeats": 263,
+      "center": [
+        -39.03,
+        8.13,
+        -73.5
+      ],
+      "inwardNormal": [
+        0.475,
+        0.88
+      ]
+    },
+    {
+      "blockIdx": 2,
+      "blockCode": 103,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 2,
+      "gate": "N3",
+      "price": 55,
+      "totalSeats": 446,
+      "availableSeats": 325,
+      "center": [
+        -28.75,
+        8.12,
+        -77.34
+      ],
+      "inwardNormal": [
+        0.2421,
+        0.9702
+      ]
+    },
+    {
+      "blockIdx": 3,
+      "blockCode": 104,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 3,
+      "gate": "N4",
+      "price": 55,
+      "totalSeats": 886,
+      "availableSeats": 637,
+      "center": [
+        -13.97,
+        8.11,
+        -79.22
+      ],
+      "inwardNormal": [
+        0.0572,
+        0.9984
+      ]
+    },
+    {
+      "blockIdx": 4,
+      "blockCode": 105,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 4,
+      "gate": "N5",
+      "price": 55,
+      "totalSeats": 886,
+      "availableSeats": 646,
+      "center": [
+        13.97,
+        8.11,
+        -79.22
+      ],
+      "inwardNormal": [
+        -0.0572,
+        0.9984
+      ]
+    },
+    {
+      "blockIdx": 5,
+      "blockCode": 106,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 5,
+      "gate": "N6",
+      "price": 55,
+      "totalSeats": 446,
+      "availableSeats": 325,
+      "center": [
+        28.75,
+        8.12,
+        -77.34
+      ],
+      "inwardNormal": [
+        -0.2421,
+        0.9702
+      ]
+    },
+    {
+      "blockIdx": 6,
+      "blockCode": 107,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 6,
+      "gate": "N7",
+      "price": 55,
+      "totalSeats": 365,
+      "availableSeats": 270,
+      "center": [
+        39.03,
+        8.13,
+        -73.5
+      ],
+      "inwardNormal": [
+        -0.475,
+        0.88
+      ]
+    },
+    {
+      "blockIdx": 7,
+      "blockCode": 108,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 7,
+      "gate": "N8",
+      "price": 55,
+      "totalSeats": 348,
+      "availableSeats": 260,
+      "center": [
+        46.98,
+        8.1,
+        -67.63
+      ],
+      "inwardNormal": [
+        -0.6963,
+        0.7178
+      ]
+    },
+    {
+      "blockIdx": 8,
+      "blockCode": 125,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 8,
+      "gate": "E1",
+      "price": 75,
+      "totalSeats": 374,
+      "availableSeats": 290,
+      "center": [
+        53.13,
+        8.08,
+        -59.72
+      ],
+      "inwardNormal": [
+        -0.8575,
+        0.5145
+      ]
+    },
+    {
+      "blockIdx": 9,
+      "blockCode": 126,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 9,
+      "gate": "E2",
+      "price": 75,
+      "totalSeats": 444,
+      "availableSeats": 319,
+      "center": [
+        57.63,
+        8.04,
+        -49.52
+      ],
+      "inwardNormal": [
+        -0.9486,
+        0.3164
+      ]
+    },
+    {
+      "blockIdx": 10,
+      "blockCode": 127,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 10,
+      "gate": "E3",
+      "price": 75,
+      "totalSeats": 575,
+      "availableSeats": 423,
+      "center": [
+        60.65,
+        8.04,
+        -36.48
+      ],
+      "inwardNormal": [
+        -0.9883,
+        0.1522
+      ]
+    },
+    {
+      "blockIdx": 11,
+      "blockCode": 128,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 11,
+      "gate": "E4",
+      "price": 75,
+      "totalSeats": 1148,
+      "availableSeats": 825,
+      "center": [
+        62.12,
+        8.02,
+        -17.7
+      ],
+      "inwardNormal": [
+        -0.9994,
+        0.0353
+      ]
+    },
+    {
+      "blockIdx": 12,
+      "blockCode": 129,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 12,
+      "gate": "E5",
+      "price": 75,
+      "totalSeats": 1148,
+      "availableSeats": 826,
+      "center": [
+        62.12,
+        8.02,
+        17.7
+      ],
+      "inwardNormal": [
+        -0.9994,
+        -0.0353
+      ]
+    },
+    {
+      "blockIdx": 13,
+      "blockCode": 130,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 13,
+      "gate": "E6",
+      "price": 75,
+      "totalSeats": 575,
+      "availableSeats": 439,
+      "center": [
+        60.65,
+        8.04,
+        36.48
+      ],
+      "inwardNormal": [
+        -0.9883,
+        -0.1522
+      ]
+    },
+    {
+      "blockIdx": 14,
+      "blockCode": 131,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 14,
+      "gate": "E7",
+      "price": 75,
+      "totalSeats": 444,
+      "availableSeats": 319,
+      "center": [
+        57.63,
+        8.04,
+        49.52
+      ],
+      "inwardNormal": [
+        -0.9486,
+        -0.3164
+      ]
+    },
+    {
+      "blockIdx": 15,
+      "blockCode": 132,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 15,
+      "gate": "E8",
+      "price": 75,
+      "totalSeats": 374,
+      "availableSeats": 267,
+      "center": [
+        53.13,
+        8.08,
+        59.72
+      ],
+      "inwardNormal": [
+        -0.8575,
+        -0.5145
+      ]
+    },
+    {
+      "blockIdx": 16,
+      "blockCode": 109,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 16,
+      "gate": "S1",
+      "price": 55,
+      "totalSeats": 348,
+      "availableSeats": 264,
+      "center": [
+        46.98,
+        8.1,
+        67.63
+      ],
+      "inwardNormal": [
+        -0.6963,
+        -0.7178
+      ]
+    },
+    {
+      "blockIdx": 17,
+      "blockCode": 110,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 17,
+      "gate": "S2",
+      "price": 55,
+      "totalSeats": 365,
+      "availableSeats": 279,
+      "center": [
+        39.03,
+        8.13,
+        73.5
+      ],
+      "inwardNormal": [
+        -0.475,
+        -0.88
+      ]
+    },
+    {
+      "blockIdx": 18,
+      "blockCode": 111,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 18,
+      "gate": "S3",
+      "price": 55,
+      "totalSeats": 446,
+      "availableSeats": 326,
+      "center": [
+        28.75,
+        8.12,
+        77.34
+      ],
+      "inwardNormal": [
+        -0.2421,
+        -0.9702
+      ]
+    },
+    {
+      "blockIdx": 19,
+      "blockCode": 112,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 19,
+      "gate": "S4",
+      "price": 55,
+      "totalSeats": 886,
+      "availableSeats": 652,
+      "center": [
+        13.97,
+        8.11,
+        79.22
+      ],
+      "inwardNormal": [
+        -0.0572,
+        -0.9984
+      ]
+    },
+    {
+      "blockIdx": 20,
+      "blockCode": 113,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 20,
+      "gate": "S5",
+      "price": 55,
+      "totalSeats": 886,
+      "availableSeats": 651,
+      "center": [
+        -13.97,
+        8.11,
+        79.22
+      ],
+      "inwardNormal": [
+        0.0572,
+        -0.9984
+      ]
+    },
+    {
+      "blockIdx": 21,
+      "blockCode": 114,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 21,
+      "gate": "S6",
+      "price": 55,
+      "totalSeats": 446,
+      "availableSeats": 323,
+      "center": [
+        -28.75,
+        8.12,
+        77.34
+      ],
+      "inwardNormal": [
+        0.2421,
+        -0.9702
+      ]
+    },
+    {
+      "blockIdx": 22,
+      "blockCode": 115,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 22,
+      "gate": "S7",
+      "price": 55,
+      "totalSeats": 365,
+      "availableSeats": 274,
+      "center": [
+        -39.03,
+        8.13,
+        73.5
+      ],
+      "inwardNormal": [
+        0.475,
+        -0.88
+      ]
+    },
+    {
+      "blockIdx": 23,
+      "blockCode": 116,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 23,
+      "gate": "S8",
+      "price": 55,
+      "totalSeats": 348,
+      "availableSeats": 254,
+      "center": [
+        -46.98,
+        8.1,
+        67.63
+      ],
+      "inwardNormal": [
+        0.6963,
+        -0.7178
+      ]
+    },
+    {
+      "blockIdx": 24,
+      "blockCode": 117,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 24,
+      "gate": "W1",
+      "price": 75,
+      "totalSeats": 374,
+      "availableSeats": 273,
+      "center": [
+        -53.13,
+        8.08,
+        59.72
+      ],
+      "inwardNormal": [
+        0.8575,
+        -0.5145
+      ]
+    },
+    {
+      "blockIdx": 25,
+      "blockCode": 118,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 25,
+      "gate": "W2",
+      "price": 75,
+      "totalSeats": 444,
+      "availableSeats": 299,
+      "center": [
+        -57.63,
+        8.04,
+        49.52
+      ],
+      "inwardNormal": [
+        0.9486,
+        -0.3164
+      ]
+    },
+    {
+      "blockIdx": 26,
+      "blockCode": 119,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 26,
+      "gate": "W3",
+      "price": 75,
+      "totalSeats": 575,
+      "availableSeats": 435,
+      "center": [
+        -60.65,
+        8.04,
+        36.48
+      ],
+      "inwardNormal": [
+        0.9883,
+        -0.1522
+      ]
+    },
+    {
+      "blockIdx": 27,
+      "blockCode": 120,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 27,
+      "gate": "W4",
+      "price": 75,
+      "totalSeats": 1148,
+      "availableSeats": 842,
+      "center": [
+        -62.12,
+        8.02,
+        17.7
+      ],
+      "inwardNormal": [
+        0.9994,
+        -0.0353
+      ]
+    },
+    {
+      "blockIdx": 28,
+      "blockCode": 121,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 28,
+      "gate": "W5",
+      "price": 75,
+      "totalSeats": 1148,
+      "availableSeats": 843,
+      "center": [
+        -62.12,
+        8.02,
+        -17.7
+      ],
+      "inwardNormal": [
+        0.9994,
+        0.0353
+      ]
+    },
+    {
+      "blockIdx": 29,
+      "blockCode": 122,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 29,
+      "gate": "W6",
+      "price": 75,
+      "totalSeats": 575,
+      "availableSeats": 416,
+      "center": [
+        -60.65,
+        8.04,
+        -36.48
+      ],
+      "inwardNormal": [
+        0.9883,
+        0.1522
+      ]
+    },
+    {
+      "blockIdx": 30,
+      "blockCode": 123,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 30,
+      "gate": "W7",
+      "price": 75,
+      "totalSeats": 444,
+      "availableSeats": 314,
+      "center": [
+        -57.63,
+        8.04,
+        -49.52
+      ],
+      "inwardNormal": [
+        0.9486,
+        0.3164
+      ]
+    },
+    {
+      "blockIdx": 31,
+      "blockCode": 124,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 0,
+      "tierName": "Lower tier",
+      "sector": 31,
+      "gate": "W8",
+      "price": 75,
+      "totalSeats": 374,
+      "availableSeats": 278,
+      "center": [
+        -53.13,
+        8.08,
+        -59.72
+      ],
+      "inwardNormal": [
+        0.8575,
+        0.5145
+      ]
+    },
+    {
+      "blockIdx": 32,
+      "blockCode": 201,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 0,
+      "gate": "N1",
+      "price": 45,
+      "totalSeats": 647,
+      "availableSeats": 471,
+      "center": [
+        -68.13,
+        27.97,
+        -91.56
+      ],
+      "inwardNormal": [
+        0.6712,
+        0.7413
+      ]
+    },
+    {
+      "blockIdx": 33,
+      "blockCode": 202,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 1,
+      "gate": "N2",
+      "price": 45,
+      "totalSeats": 690,
+      "availableSeats": 511,
+      "center": [
+        -56.57,
+        27.99,
+        -99.47
+      ],
+      "inwardNormal": [
+        0.45,
+        0.893
+      ]
+    },
+    {
+      "blockIdx": 34,
+      "blockCode": 203,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 2,
+      "gate": "N3",
+      "price": 45,
+      "totalSeats": 846,
+      "availableSeats": 617,
+      "center": [
+        -41.66,
+        27.98,
+        -104.67
+      ],
+      "inwardNormal": [
+        0.2269,
+        0.9739
+      ]
+    },
+    {
+      "blockIdx": 35,
+      "blockCode": 204,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 3,
+      "gate": "N4",
+      "price": 45,
+      "totalSeats": 1651,
+      "availableSeats": 1200,
+      "center": [
+        -20.21,
+        27.96,
+        -107.23
+      ],
+      "inwardNormal": [
+        0.0535,
+        0.9986
+      ]
+    },
+    {
+      "blockIdx": 36,
+      "blockCode": 205,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 4,
+      "gate": "N5",
+      "price": 45,
+      "totalSeats": 1651,
+      "availableSeats": 1213,
+      "center": [
+        20.21,
+        27.96,
+        -107.23
+      ],
+      "inwardNormal": [
+        -0.0535,
+        0.9986
+      ]
+    },
+    {
+      "blockIdx": 37,
+      "blockCode": 206,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 5,
+      "gate": "N6",
+      "price": 45,
+      "totalSeats": 846,
+      "availableSeats": 624,
+      "center": [
+        41.66,
+        27.98,
+        -104.67
+      ],
+      "inwardNormal": [
+        -0.2269,
+        0.9739
+      ]
+    },
+    {
+      "blockIdx": 38,
+      "blockCode": 207,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 6,
+      "gate": "N7",
+      "price": 45,
+      "totalSeats": 690,
+      "availableSeats": 516,
+      "center": [
+        56.57,
+        27.99,
+        -99.47
+      ],
+      "inwardNormal": [
+        -0.45,
+        0.893
+      ]
+    },
+    {
+      "blockIdx": 39,
+      "blockCode": 208,
+      "standId": 0,
+      "standName": "North Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 7,
+      "gate": "N8",
+      "price": 45,
+      "totalSeats": 647,
+      "availableSeats": 458,
+      "center": [
+        68.13,
+        27.97,
+        -91.56
+      ],
+      "inwardNormal": [
+        -0.6712,
+        0.7413
+      ]
+    },
+    {
+      "blockIdx": 40,
+      "blockCode": 225,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 8,
+      "gate": "E1",
+      "price": 45,
+      "totalSeats": 680,
+      "availableSeats": 492,
+      "center": [
+        77.07,
+        27.94,
+        -80.87
+      ],
+      "inwardNormal": [
+        -0.8411,
+        0.5409
+      ]
+    },
+    {
+      "blockIdx": 41,
+      "blockCode": 226,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 9,
+      "gate": "E2",
+      "price": 45,
+      "totalSeats": 788,
+      "availableSeats": 577,
+      "center": [
+        83.68,
+        27.93,
+        -67.11
+      ],
+      "inwardNormal": [
+        -0.9416,
+        0.3367
+      ]
+    },
+    {
+      "blockIdx": 42,
+      "blockCode": 227,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 10,
+      "gate": "E3",
+      "price": 45,
+      "totalSeats": 1008,
+      "availableSeats": 711,
+      "center": [
+        88.03,
+        27.9,
+        -49.42
+      ],
+      "inwardNormal": [
+        -0.9866,
+        0.163
+      ]
+    },
+    {
+      "blockIdx": 43,
+      "blockCode": 228,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 11,
+      "gate": "E4",
+      "price": 45,
+      "totalSeats": 1978,
+      "availableSeats": 1434,
+      "center": [
+        90.19,
+        27.88,
+        -23.96
+      ],
+      "inwardNormal": [
+        -0.9993,
+        0.0379
+      ]
+    },
+    {
+      "blockIdx": 44,
+      "blockCode": 229,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 12,
+      "gate": "E5",
+      "price": 45,
+      "totalSeats": 1978,
+      "availableSeats": 1445,
+      "center": [
+        90.19,
+        27.88,
+        23.96
+      ],
+      "inwardNormal": [
+        -0.9993,
+        -0.0379
+      ]
+    },
+    {
+      "blockIdx": 45,
+      "blockCode": 230,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 13,
+      "gate": "E6",
+      "price": 45,
+      "totalSeats": 1008,
+      "availableSeats": 725,
+      "center": [
+        88.03,
+        27.9,
+        49.42
+      ],
+      "inwardNormal": [
+        -0.9866,
+        -0.163
+      ]
+    },
+    {
+      "blockIdx": 46,
+      "blockCode": 231,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 14,
+      "gate": "E7",
+      "price": 45,
+      "totalSeats": 788,
+      "availableSeats": 583,
+      "center": [
+        83.68,
+        27.93,
+        67.11
+      ],
+      "inwardNormal": [
+        -0.9416,
+        -0.3367
+      ]
+    },
+    {
+      "blockIdx": 47,
+      "blockCode": 232,
+      "standId": 1,
+      "standName": "East Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 15,
+      "gate": "E8",
+      "price": 45,
+      "totalSeats": 680,
+      "availableSeats": 495,
+      "center": [
+        77.07,
+        27.94,
+        80.87
+      ],
+      "inwardNormal": [
+        -0.8411,
+        -0.5409
+      ]
+    },
+    {
+      "blockIdx": 48,
+      "blockCode": 209,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 16,
+      "gate": "S1",
+      "price": 45,
+      "totalSeats": 647,
+      "availableSeats": 457,
+      "center": [
+        68.13,
+        27.97,
+        91.56
+      ],
+      "inwardNormal": [
+        -0.6712,
+        -0.7413
+      ]
+    },
+    {
+      "blockIdx": 49,
+      "blockCode": 210,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 17,
+      "gate": "S2",
+      "price": 45,
+      "totalSeats": 690,
+      "availableSeats": 500,
+      "center": [
+        56.57,
+        27.99,
+        99.47
+      ],
+      "inwardNormal": [
+        -0.45,
+        -0.893
+      ]
+    },
+    {
+      "blockIdx": 50,
+      "blockCode": 211,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 18,
+      "gate": "S3",
+      "price": 45,
+      "totalSeats": 846,
+      "availableSeats": 621,
+      "center": [
+        41.66,
+        27.98,
+        104.67
+      ],
+      "inwardNormal": [
+        -0.2269,
+        -0.9739
+      ]
+    },
+    {
+      "blockIdx": 51,
+      "blockCode": 212,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 19,
+      "gate": "S4",
+      "price": 45,
+      "totalSeats": 1651,
+      "availableSeats": 1186,
+      "center": [
+        20.21,
+        27.96,
+        107.23
+      ],
+      "inwardNormal": [
+        -0.0535,
+        -0.9986
+      ]
+    },
+    {
+      "blockIdx": 52,
+      "blockCode": 213,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 20,
+      "gate": "S5",
+      "price": 45,
+      "totalSeats": 1651,
+      "availableSeats": 1199,
+      "center": [
+        -20.21,
+        27.96,
+        107.23
+      ],
+      "inwardNormal": [
+        0.0535,
+        -0.9986
+      ]
+    },
+    {
+      "blockIdx": 53,
+      "blockCode": 214,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 21,
+      "gate": "S6",
+      "price": 45,
+      "totalSeats": 846,
+      "availableSeats": 642,
+      "center": [
+        -41.66,
+        27.98,
+        104.67
+      ],
+      "inwardNormal": [
+        0.2269,
+        -0.9739
+      ]
+    },
+    {
+      "blockIdx": 54,
+      "blockCode": 215,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 22,
+      "gate": "S7",
+      "price": 45,
+      "totalSeats": 690,
+      "availableSeats": 496,
+      "center": [
+        -56.57,
+        27.99,
+        99.47
+      ],
+      "inwardNormal": [
+        0.45,
+        -0.893
+      ]
+    },
+    {
+      "blockIdx": 55,
+      "blockCode": 216,
+      "standId": 2,
+      "standName": "South Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 23,
+      "gate": "S8",
+      "price": 45,
+      "totalSeats": 647,
+      "availableSeats": 474,
+      "center": [
+        -68.13,
+        27.97,
+        91.56
+      ],
+      "inwardNormal": [
+        0.6712,
+        -0.7413
+      ]
+    },
+    {
+      "blockIdx": 56,
+      "blockCode": 217,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 24,
+      "gate": "W1",
+      "price": 45,
+      "totalSeats": 680,
+      "availableSeats": 494,
+      "center": [
+        -77.07,
+        27.94,
+        80.87
+      ],
+      "inwardNormal": [
+        0.8411,
+        -0.5409
+      ]
+    },
+    {
+      "blockIdx": 57,
+      "blockCode": 218,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 25,
+      "gate": "W2",
+      "price": 45,
+      "totalSeats": 788,
+      "availableSeats": 579,
+      "center": [
+        -83.68,
+        27.93,
+        67.11
+      ],
+      "inwardNormal": [
+        0.9416,
+        -0.3367
+      ]
+    },
+    {
+      "blockIdx": 58,
+      "blockCode": 219,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 26,
+      "gate": "W3",
+      "price": 45,
+      "totalSeats": 1008,
+      "availableSeats": 738,
+      "center": [
+        -88.03,
+        27.9,
+        49.42
+      ],
+      "inwardNormal": [
+        0.9866,
+        -0.163
+      ]
+    },
+    {
+      "blockIdx": 59,
+      "blockCode": 220,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 27,
+      "gate": "W4",
+      "price": 45,
+      "totalSeats": 1978,
+      "availableSeats": 1428,
+      "center": [
+        -90.19,
+        27.88,
+        23.96
+      ],
+      "inwardNormal": [
+        0.9993,
+        -0.0379
+      ]
+    },
+    {
+      "blockIdx": 60,
+      "blockCode": 221,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 28,
+      "gate": "W5",
+      "price": 45,
+      "totalSeats": 1978,
+      "availableSeats": 1427,
+      "center": [
+        -90.19,
+        27.88,
+        -23.96
+      ],
+      "inwardNormal": [
+        0.9993,
+        0.0379
+      ]
+    },
+    {
+      "blockIdx": 61,
+      "blockCode": 222,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 29,
+      "gate": "W6",
+      "price": 45,
+      "totalSeats": 1008,
+      "availableSeats": 718,
+      "center": [
+        -88.03,
+        27.9,
+        -49.42
+      ],
+      "inwardNormal": [
+        0.9866,
+        0.163
+      ]
+    },
+    {
+      "blockIdx": 62,
+      "blockCode": 223,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 30,
+      "gate": "W7",
+      "price": 45,
+      "totalSeats": 788,
+      "availableSeats": 589,
+      "center": [
+        -83.68,
+        27.93,
+        -67.11
+      ],
+      "inwardNormal": [
+        0.9416,
+        0.3367
+      ]
+    },
+    {
+      "blockIdx": 63,
+      "blockCode": 224,
+      "standId": 3,
+      "standName": "West Stand",
+      "tier": 1,
+      "tierName": "Upper tier",
+      "sector": 31,
+      "gate": "W8",
+      "price": 45,
+      "totalSeats": 680,
+      "availableSeats": 487,
+      "center": [
+        -77.07,
+        27.94,
+        -80.87
+      ],
+      "inwardNormal": [
+        0.8411,
+        0.5409
+      ]
+    }
+  ],
+  "skybox18": {
+    "seats": [
+      {
+        "seatNum": 1,
+        "x": 58.682,
+        "y": 14.7,
+        "z": -76.544,
+        "yaw": -0.8857
+      },
+      {
+        "seatNum": 2,
+        "x": 59.41,
+        "y": 14.7,
+        "z": -75.654,
+        "yaw": -0.8857
+      },
+      {
+        "seatNum": 3,
+        "x": 60.138,
+        "y": 14.7,
+        "z": -74.764,
+        "yaw": -0.8857
+      },
+      {
+        "seatNum": 4,
+        "x": 60.866,
+        "y": 14.7,
+        "z": -73.873,
+        "yaw": -0.8857
+      },
+      {
+        "seatNum": 5,
+        "x": 61.593,
+        "y": 14.7,
+        "z": -72.983,
+        "yaw": -0.8857
+      },
+      {
+        "seatNum": 6,
+        "x": 62.321,
+        "y": 14.7,
+        "z": -72.092,
+        "yaw": -0.8857
+      }
+    ],
+    "price": 250,
+    "center": [
+      61.19863261407166,
+      14.75,
+      -74.88780043564033
+    ],
+    "normal": [
+      -0.7743281316466012,
+      0.6327842796251213
+    ]
+  }
+}
